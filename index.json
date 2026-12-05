@@ -1,0 +1,48 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "CY",
+  "name": "Cyprus"
+ },
+ "at": "2026-12-05T11:51:14Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 24915,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 10568,
+   "bytes": 899770
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 10250,
+   "bytes": 899731
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 4097,
+   "bytes": 319630
+  }
+ ],
+ "bytes": 2119131,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 1042,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 1042,
+    "bytes": 98915
+   }
+  ],
+  "bytes": 98915,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-cy",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
